@@ -10,6 +10,9 @@ ports:
   - name: http
     host_base: 8080
     container: 8080
+  - name: frontend
+    host_base: 3000
+    container: 3000
   - name: postgres
     host_base: 5900
     container: 5432
