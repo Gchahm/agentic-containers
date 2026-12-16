@@ -218,6 +218,6 @@ COPY --chown=agent:agent types/go/scripts/home/. /usr/local/bin/
 
 WORKDIR /home/agent/workspace
 
-EXPOSE 22 8080 5432
+EXPOSE 22 3000 8080 5432
 ENTRYPOINT ["/usr/bin/tini", "--"]
 CMD ["/usr/local/bin/startup"]
